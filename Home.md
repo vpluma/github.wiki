@@ -97,5 +97,3 @@ The nation's premier cybersecurity competition. Lancer teams defend virtual netw
 ### 💜 Girls Who Code Club
 A safe, empowering space dedicated to closing the gender gap in tech — through coding projects, mentorship, and community building.
  
----
-``````````
