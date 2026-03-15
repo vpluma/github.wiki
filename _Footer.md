@@ -1,3 +1,1 @@
----
-``````````
-Norwalk High School - Computer Science Pathway 
+#### Norwalk High School - Computer Science Pathway 
